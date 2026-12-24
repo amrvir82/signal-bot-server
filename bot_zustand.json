@@ -1,17 +1,7 @@
 {
-  "positionen": {
-    "GOLD": {
-      "richtung": 1,
-      "einstieg": 3657.15,
-      "stop_loss": 3631.655419670846,
-      "gewinnziel": 3708.139160658308,
-      "einstiegs_kerze": "2026-12-24 08:00:00+01:00",
-      "groesse": 1.09,
-      "deal_id": "00000000-7d00-5f7f-04a5-d45e0015549e"
-    }
-  },
+  "positionen": {},
   "letzte_kerze": {
-    "GOLD": "2026-12-24 14:00:00+01:00"
+    "GOLD": "2026-12-24 18:00:00+01:00"
   },
-  "tagesabschluss": "2026-12-23"
+  "tagesabschluss": "2026-12-24"
 }
